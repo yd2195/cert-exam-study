@@ -1,0 +1,8 @@
+node_modules/
+dist/
+*.local
+.DS_Store
+__pycache__/
+# 원본 PDF는 저장소에 넣지 않음 (변환 결과만 커밋)
+*.pdf
+tsconfig.tsbuildinfo

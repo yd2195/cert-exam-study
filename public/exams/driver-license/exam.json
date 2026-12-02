@@ -1,0 +1,49 @@
+{
+  "id": "driver-license",
+  "title": "운전면허 학과시험",
+  "source": "도로교통공단 운전면허 학과시험 문제은행 (2026.11.30. 기준)",
+  "sourceUrl": "https://www.safedriving.or.kr",
+  "version": "2026-11-30",
+  "categories": [
+    { "id": "sentence", "label": "문장형" },
+    { "id": "sign", "label": "안전표지형" },
+    { "id": "photo", "label": "사진형" },
+    { "id": "illust", "label": "일러스트형" },
+    {
+      "id": "video",
+      "label": "영상형",
+      "optional": true,
+      "notice": "영상을 보고 푸는 문제입니다. 문제은행 PDF에는 영상이 없어 문제와 해설만 제공합니다. 영상은 도로교통공단 안전운전 통합민원 홈페이지에서 확인하세요."
+    }
+  ],
+  "mockExams": [
+    {
+      "id": "class1",
+      "label": "제1종 보통",
+      "timeLimitMin": 40,
+      "passScore": 70,
+      "composition": [
+        { "category": "sentence", "answerCount": 1, "count": 17, "points": 2 },
+        { "category": "sentence", "answerCount": 2, "count": 4, "points": 3 },
+        { "category": "sign", "count": 5, "points": 2 },
+        { "category": "photo", "count": 6, "points": 3 },
+        { "category": "illust", "count": 7, "points": 3 },
+        { "category": "video", "count": 1, "points": 5 }
+      ]
+    },
+    {
+      "id": "class2",
+      "label": "제2종 보통",
+      "timeLimitMin": 40,
+      "passScore": 60,
+      "composition": [
+        { "category": "sentence", "answerCount": 1, "count": 17, "points": 2 },
+        { "category": "sentence", "answerCount": 2, "count": 4, "points": 3 },
+        { "category": "sign", "count": 5, "points": 2 },
+        { "category": "photo", "count": 6, "points": 3 },
+        { "category": "illust", "count": 7, "points": 3 },
+        { "category": "video", "count": 1, "points": 5 }
+      ]
+    }
+  ]
+}
