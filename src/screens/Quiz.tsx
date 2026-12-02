@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { useApp } from '../store';
-import { defaultStars, isCorrect, maxStars } from '../srs';
+import { defaultStars, isCorrect, maxStars, requiredAnswerCount } from '../srs';
 import type { Stars } from '../types';
 import { Header, ProgressBar, StarRating } from '../components/common';
 import QuestionView from '../components/QuestionView';
@@ -54,7 +54,7 @@ export default function Quiz() {
   const toggle = useCallback(
     (n: number) => {
       if (!q || revealed) return;
-      const need = q.answer.length;
+      const need = requiredAnswerCount(q);
       setSelected((s) => {
         if (s.includes(n)) return s.filter((x) => x !== n);
         if (need === 1) return [n];
@@ -66,7 +66,7 @@ export default function Quiz() {
   );
 
   const submit = useCallback(() => {
-    if (!q || selected.length !== q.answer.length) return;
+    if (!q || selected.length !== requiredAnswerCount(q)) return;
     setRevealed(true);
   }, [q, selected]);
 
@@ -159,8 +159,8 @@ export default function Quiz() {
 
       <div className="action-bar">
         {!revealed ? (
-          <button className="btn primary block" disabled={selected.length !== q.answer.length} onClick={submit}>
-            {selected.length === q.answer.length ? '제출' : `${q.answer.length - selected.length}개 더 고르세요`}
+          <button className="btn primary block" disabled={selected.length !== requiredAnswerCount(q)} onClick={submit}>
+            {selected.length === requiredAnswerCount(q) ? '제출' : `${requiredAnswerCount(q) - selected.length}개 더 고르세요`}
           </button>
         ) : (
           <div className="rate-box">

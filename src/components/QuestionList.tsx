@@ -18,7 +18,7 @@ export default function QuestionList({ items, onOpen }: { items: Question[]; onO
           return (
             <li key={q.id}>
               <button onClick={() => onOpen(q, i)}>
-                <span className="q-list-no">{q.no}</span>
+                <span className="q-list-no">{q.originalNo ?? q.no}</span>
                 <span className="q-list-text">
                   {q.question}
                   <small>

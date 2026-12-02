@@ -133,7 +133,7 @@ export default function SettingsScreen() {
         <section className="card">
           <h3>오프라인 사용</h3>
           <p className="muted small">
-            {exam.def.title}의 문제와 그림(약 6MB)을 미리 받아 두면 인터넷이 없어도 모든 문제를 풀 수 있습니다. 와이파이에서 받는 것을 권합니다.
+            {exam.def.title}의 문제와 그림을 미리 받아 두면 인터넷이 없어도 모든 문제를 풀 수 있습니다. 한국사는 이미지가 많아 시간이 걸릴 수 있습니다. 와이파이에서 받는 것을 권합니다.
           </p>
           {dl && !dl.msg && <ProgressBar value={dl.done} max={dl.total} />}
           {dl?.msg && <p className="small">{dl.msg}</p>}

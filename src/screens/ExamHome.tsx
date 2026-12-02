@@ -3,6 +3,7 @@ import { useApp } from '../store';
 import { go } from '../router';
 import { BUCKETS, bucketQuestions, shuffle } from '../srs';
 import { Header, ProgressBar, SourceNote } from '../components/common';
+import HistoryResources from '../components/HistoryResources';
 
 export default function ExamHome() {
   const { exam, state, setSession, setCursor } = useApp();
@@ -10,6 +11,7 @@ export default function ExamHome() {
   const qs = exam!.questions;
   const [cat, setCat] = useState<string>('all');
   const [count, setCount] = useState(20);
+  const [mockId, setMockId] = useState(def.mockExams[0]?.id ?? '');
 
   const counts = useMemo(() => {
     const now = Date.now();
@@ -62,7 +64,10 @@ export default function ExamHome() {
 
       <section className="card">
         <h3>문제 풀기</h3>
-        <div className="seg" role="tablist" aria-label="유형">
+        {def.resources ? <label>회차 <select value={cat} onChange={(e) => setCat(e.target.value)}>
+          <option value="all">전체 회차</option>
+          {cats.map((c) => <option key={c.id} value={c.id}>{c.label}</option>)}
+        </select></label> : <div className="seg" role="tablist" aria-label="유형">
           <button className={cat === 'all' ? 'on' : ''} onClick={() => setCat('all')}>
             전체
           </button>
@@ -71,7 +76,7 @@ export default function ExamHome() {
               {c.label}
             </button>
           ))}
-        </div>
+        </div>}
         <div className="grid2">
           <button
             className="btn"
@@ -82,7 +87,7 @@ export default function ExamHome() {
             }}
           >
             순서대로
-            <small>{resuming ? `${pool[resumeIdx].no}번부터 이어풀기` : `${pool.length}문항`}</small>
+              <small>{resuming ? `${pool[resumeIdx].originalNo ?? pool[resumeIdx].no}번부터 이어풀기` : `${pool.length}문항`}</small>
           </button>
           <div className="btn-split">
             <button className="btn" onClick={() => start(`랜덤 ${count}문항 · ${catLabel}`, shuffle(pool).slice(0, count).map((q) => q.id))}>
@@ -102,6 +107,13 @@ export default function ExamHome() {
 
       <section className="card">
         <h3>모의고사</h3>
+        {def.resources ? <>
+          <label>회차 <select value={mockId} onChange={(e) => setMockId(e.target.value)}>
+            {def.mockExams.map((m) => <option key={m.id} value={m.id}>{m.label}</option>)}
+          </select></label>
+          <p className="muted small">50문항 · {def.mockExams[0]?.timeLimitMin}분 · 공식 순서·배점 · 점수별 인증 등급 판정</p>
+          <a className="btn primary block" href={`#/e/${def.id}/mock/${mockId}`}>선택한 회차 풀기</a>
+        </> :
         <div className="grid2">
           {def.mockExams.map((m) => (
             <a key={m.id} className="btn" href={`#/e/${def.id}/mock/${m.id}`}>
@@ -111,7 +123,7 @@ export default function ExamHome() {
               </small>
             </a>
           ))}
-        </div>
+        </div>}
       </section>
 
       <section className="card">
@@ -141,6 +153,7 @@ export default function ExamHome() {
       </div>
 
       <SourceNote text={def.source} url={def.sourceUrl} />
+      {def.resources && <HistoryResources def={def} questions={exam!.allQuestions} />}
     </div>
   );
 }

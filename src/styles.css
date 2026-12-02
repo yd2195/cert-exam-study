@@ -279,3 +279,10 @@ details.card summary { cursor: pointer; font-weight: 700; }
   .q-figure .img-btn { flex: 1.6; }
   .q-figure .situation { flex: 1; }
 }
+/* History exams retain the original question artwork and official answer sheet. */
+.history-question .img-btn img { max-height: none; }
+.resource-links { margin: 1rem 0; }
+.card label { display: block; margin: .75rem 0; }
+.card label select { max-width: 100%; padding: .6rem; margin-left: .5rem; }
+.card details { margin-top: 1rem; }
+.card summary { cursor: pointer; padding: .5rem 0; }
