@@ -58,10 +58,15 @@ export function record(
 }
 
 export function isCorrect(q: Question, selected: number[]) {
+  if (q.allCorrect) return true;
   if (selected.length !== q.answer.length) return false;
   const a = [...q.answer].sort();
   const s = [...selected].sort();
   return a.every((v, i) => v === s[i]);
+}
+
+export function requiredAnswerCount(q: Question) {
+  return q.allCorrect ? 1 : q.answer.length;
 }
 
 export type BucketId = 'due' | 'wrong' | 'low' | 'favorite' | 'unseen';

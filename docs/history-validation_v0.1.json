@@ -1,0 +1,282 @@
+{
+  "version": "v0.1",
+  "checkedAt": "2026-12-02",
+  "sourceSets": 39,
+  "pdfFiles": 78,
+  "questions": 1950,
+  "checks": [
+    {
+      "round": 81,
+      "level": "advanced",
+      "questions": 50,
+      "answerCellsMatched": 50,
+      "totalPoints": 100
+    },
+    {
+      "round": 80,
+      "level": "advanced",
+      "questions": 50,
+      "answerCellsMatched": 50,
+      "totalPoints": 100
+    },
+    {
+      "round": 79,
+      "level": "advanced",
+      "questions": 50,
+      "answerCellsMatched": 50,
+      "totalPoints": 100
+    },
+    {
+      "round": 78,
+      "level": "advanced",
+      "questions": 50,
+      "answerCellsMatched": 50,
+      "totalPoints": 100
+    },
+    {
+      "round": 77,
+      "level": "advanced",
+      "questions": 50,
+      "answerCellsMatched": 50,
+      "totalPoints": 100
+    },
+    {
+      "round": 76,
+      "level": "advanced",
+      "questions": 50,
+      "answerCellsMatched": 50,
+      "totalPoints": 100
+    },
+    {
+      "round": 75,
+      "level": "advanced",
+      "questions": 50,
+      "answerCellsMatched": 50,
+      "totalPoints": 100
+    },
+    {
+      "round": 74,
+      "level": "advanced",
+      "questions": 50,
+      "answerCellsMatched": 50,
+      "totalPoints": 100
+    },
+    {
+      "round": 73,
+      "level": "advanced",
+      "questions": 50,
+      "answerCellsMatched": 50,
+      "totalPoints": 100
+    },
+    {
+      "round": 72,
+      "level": "advanced",
+      "questions": 50,
+      "answerCellsMatched": 50,
+      "totalPoints": 100
+    },
+    {
+      "round": 71,
+      "level": "advanced",
+      "questions": 50,
+      "answerCellsMatched": 50,
+      "totalPoints": 100
+    },
+    {
+      "round": 70,
+      "level": "advanced",
+      "questions": 50,
+      "answerCellsMatched": 50,
+      "totalPoints": 100
+    },
+    {
+      "round": 69,
+      "level": "advanced",
+      "questions": 50,
+      "answerCellsMatched": 50,
+      "totalPoints": 100
+    },
+    {
+      "round": 68,
+      "level": "advanced",
+      "questions": 50,
+      "answerCellsMatched": 50,
+      "totalPoints": 100
+    },
+    {
+      "round": 67,
+      "level": "advanced",
+      "questions": 50,
+      "answerCellsMatched": 50,
+      "totalPoints": 100
+    },
+    {
+      "round": 66,
+      "level": "advanced",
+      "questions": 50,
+      "answerCellsMatched": 50,
+      "totalPoints": 100
+    },
+    {
+      "round": 65,
+      "level": "advanced",
+      "questions": 50,
+      "answerCellsMatched": 50,
+      "totalPoints": 100
+    },
+    {
+      "round": 64,
+      "level": "advanced",
+      "questions": 50,
+      "answerCellsMatched": 50,
+      "totalPoints": 100
+    },
+    {
+      "round": 63,
+      "level": "advanced",
+      "questions": 50,
+      "answerCellsMatched": 50,
+      "totalPoints": 100
+    },
+    {
+      "round": 62,
+      "level": "advanced",
+      "questions": 50,
+      "answerCellsMatched": 50,
+      "totalPoints": 100
+    },
+    {
+      "round": 61,
+      "level": "advanced",
+      "questions": 50,
+      "answerCellsMatched": 50,
+      "totalPoints": 100
+    },
+    {
+      "round": 60,
+      "level": "advanced",
+      "questions": 50,
+      "answerCellsMatched": 50,
+      "totalPoints": 100
+    },
+    {
+      "round": 59,
+      "level": "advanced",
+      "questions": 50,
+      "answerCellsMatched": 50,
+      "totalPoints": 100
+    },
+    {
+      "round": 58,
+      "level": "advanced",
+      "questions": 50,
+      "answerCellsMatched": 50,
+      "totalPoints": 100
+    },
+    {
+      "round": 57,
+      "level": "advanced",
+      "questions": 50,
+      "answerCellsMatched": 50,
+      "totalPoints": 100
+    },
+    {
+      "round": 79,
+      "level": "basic",
+      "questions": 50,
+      "answerCellsMatched": 50,
+      "totalPoints": 100
+    },
+    {
+      "round": 77,
+      "level": "basic",
+      "questions": 50,
+      "answerCellsMatched": 50,
+      "totalPoints": 100
+    },
+    {
+      "round": 75,
+      "level": "basic",
+      "questions": 50,
+      "answerCellsMatched": 50,
+      "totalPoints": 100
+    },
+    {
+      "round": 73,
+      "level": "basic",
+      "questions": 50,
+      "answerCellsMatched": 50,
+      "totalPoints": 100
+    },
+    {
+      "round": 71,
+      "level": "basic",
+      "questions": 50,
+      "answerCellsMatched": 50,
+      "totalPoints": 100
+    },
+    {
+      "round": 69,
+      "level": "basic",
+      "questions": 50,
+      "answerCellsMatched": 50,
+      "totalPoints": 100
+    },
+    {
+      "round": 67,
+      "level": "basic",
+      "questions": 50,
+      "answerCellsMatched": 50,
+      "totalPoints": 100
+    },
+    {
+      "round": 66,
+      "level": "basic",
+      "questions": 50,
+      "answerCellsMatched": 50,
+      "totalPoints": 100
+    },
+    {
+      "round": 64,
+      "level": "basic",
+      "questions": 50,
+      "answerCellsMatched": 50,
+      "totalPoints": 100
+    },
+    {
+      "round": 63,
+      "level": "basic",
+      "questions": 50,
+      "answerCellsMatched": 50,
+      "totalPoints": 100
+    },
+    {
+      "round": 61,
+      "level": "basic",
+      "questions": 50,
+      "answerCellsMatched": 50,
+      "totalPoints": 100
+    },
+    {
+      "round": 60,
+      "level": "basic",
+      "questions": 50,
+      "answerCellsMatched": 50,
+      "totalPoints": 100
+    },
+    {
+      "round": 58,
+      "level": "basic",
+      "questions": 50,
+      "answerCellsMatched": 50,
+      "totalPoints": 100
+    },
+    {
+      "round": 57,
+      "level": "basic",
+      "questions": 50,
+      "answerCellsMatched": 50,
+      "totalPoints": 100
+    }
+  ]
+}

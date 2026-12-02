@@ -41,6 +41,6 @@ export default function App() {
     case 'stats':
       return <Stats />;
     default:
-      return <ExamHome />;
+      return <ExamHome key={examId} />;
   }
 }

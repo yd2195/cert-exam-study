@@ -34,7 +34,7 @@ export default defineConfig({
           {
             urlPattern: ({ url }) => url.pathname.includes('/exams/'),
             handler: 'StaleWhileRevalidate',
-            options: { cacheName: 'exam-data', expiration: { maxEntries: 2000 } },
+            options: { cacheName: 'exam-data', expiration: { maxEntries: 5000 } },
           },
         ],
       },

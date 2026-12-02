@@ -1,0 +1,1038 @@
+{
+  "id": "korean-history-advanced",
+  "title": "한국사능력검정시험 심화",
+  "source": "국사편찬위원회 공개 기출문제·정답표 (2026-12-02 확인). 사진 등의 저작권은 원저작자에게 있습니다.",
+  "sourceUrl": "https://www.historyexam.go.kr/pst/list.do?bbs=dat",
+  "version": "v0.1",
+  "categories": [
+    {
+      "id": "round-81",
+      "label": "제81회 (2026-11-28)"
+    },
+    {
+      "id": "round-80",
+      "label": "제80회 (2026-10-17)"
+    },
+    {
+      "id": "round-79",
+      "label": "제79회 (2026-08-09)"
+    },
+    {
+      "id": "round-78",
+      "label": "제78회 (2026-05-23)"
+    },
+    {
+      "id": "round-77",
+      "label": "제77회 (2026-02-07)"
+    },
+    {
+      "id": "round-76",
+      "label": "제76회 (2025-10-18)"
+    },
+    {
+      "id": "round-75",
+      "label": "제75회 (2025-08-09)"
+    },
+    {
+      "id": "round-74",
+      "label": "제74회 (2025-05-24)"
+    },
+    {
+      "id": "round-73",
+      "label": "제73회 (2025-02-16)"
+    },
+    {
+      "id": "round-72",
+      "label": "제72회 (2024-10-20)"
+    },
+    {
+      "id": "round-71",
+      "label": "제71회 (2024-08-10)"
+    },
+    {
+      "id": "round-70",
+      "label": "제70회 (2024-05-25)"
+    },
+    {
+      "id": "round-69",
+      "label": "제69회 (2024-02-17)"
+    },
+    {
+      "id": "round-68",
+      "label": "제68회 (2023-12-02)"
+    },
+    {
+      "id": "round-67",
+      "label": "제67회 (2023-10-21)"
+    },
+    {
+      "id": "round-66",
+      "label": "제66회 (2023-08-13)"
+    },
+    {
+      "id": "round-65",
+      "label": "제65회 (2023-06-17)"
+    },
+    {
+      "id": "round-64",
+      "label": "제64회 (2023-04-15)"
+    },
+    {
+      "id": "round-63",
+      "label": "제63회 (2023-02-21)"
+    },
+    {
+      "id": "round-62",
+      "label": "제62회 (2022-12-03)"
+    },
+    {
+      "id": "round-61",
+      "label": "제61회 (2022-10-22)"
+    },
+    {
+      "id": "round-60",
+      "label": "제60회 (2022-08-06)"
+    },
+    {
+      "id": "round-59",
+      "label": "제59회 (2022-06-11)"
+    },
+    {
+      "id": "round-58",
+      "label": "제58회 (2022-04-10)"
+    },
+    {
+      "id": "round-57",
+      "label": "제57회 (2022-02-12)"
+    }
+  ],
+  "mockExams": [
+    {
+      "id": "round-81",
+      "label": "제81회 심화",
+      "timeLimitMin": 80,
+      "passScore": 60,
+      "preserveOrder": true,
+      "useQuestionPoints": true,
+      "gradeThresholds": [
+        {
+          "score": 80,
+          "label": "1급"
+        },
+        {
+          "score": 70,
+          "label": "2급"
+        },
+        {
+          "score": 60,
+          "label": "3급"
+        }
+      ],
+      "composition": [
+        {
+          "category": "round-81",
+          "count": 50,
+          "points": 2
+        }
+      ]
+    },
+    {
+      "id": "round-80",
+      "label": "제80회 심화",
+      "timeLimitMin": 80,
+      "passScore": 60,
+      "preserveOrder": true,
+      "useQuestionPoints": true,
+      "gradeThresholds": [
+        {
+          "score": 80,
+          "label": "1급"
+        },
+        {
+          "score": 70,
+          "label": "2급"
+        },
+        {
+          "score": 60,
+          "label": "3급"
+        }
+      ],
+      "composition": [
+        {
+          "category": "round-80",
+          "count": 50,
+          "points": 2
+        }
+      ]
+    },
+    {
+      "id": "round-79",
+      "label": "제79회 심화",
+      "timeLimitMin": 80,
+      "passScore": 60,
+      "preserveOrder": true,
+      "useQuestionPoints": true,
+      "gradeThresholds": [
+        {
+          "score": 80,
+          "label": "1급"
+        },
+        {
+          "score": 70,
+          "label": "2급"
+        },
+        {
+          "score": 60,
+          "label": "3급"
+        }
+      ],
+      "composition": [
+        {
+          "category": "round-79",
+          "count": 50,
+          "points": 2
+        }
+      ]
+    },
+    {
+      "id": "round-78",
+      "label": "제78회 심화",
+      "timeLimitMin": 80,
+      "passScore": 60,
+      "preserveOrder": true,
+      "useQuestionPoints": true,
+      "gradeThresholds": [
+        {
+          "score": 80,
+          "label": "1급"
+        },
+        {
+          "score": 70,
+          "label": "2급"
+        },
+        {
+          "score": 60,
+          "label": "3급"
+        }
+      ],
+      "composition": [
+        {
+          "category": "round-78",
+          "count": 50,
+          "points": 2
+        }
+      ]
+    },
+    {
+      "id": "round-77",
+      "label": "제77회 심화",
+      "timeLimitMin": 80,
+      "passScore": 60,
+      "preserveOrder": true,
+      "useQuestionPoints": true,
+      "gradeThresholds": [
+        {
+          "score": 80,
+          "label": "1급"
+        },
+        {
+          "score": 70,
+          "label": "2급"
+        },
+        {
+          "score": 60,
+          "label": "3급"
+        }
+      ],
+      "composition": [
+        {
+          "category": "round-77",
+          "count": 50,
+          "points": 2
+        }
+      ]
+    },
+    {
+      "id": "round-76",
+      "label": "제76회 심화",
+      "timeLimitMin": 80,
+      "passScore": 60,
+      "preserveOrder": true,
+      "useQuestionPoints": true,
+      "gradeThresholds": [
+        {
+          "score": 80,
+          "label": "1급"
+        },
+        {
+          "score": 70,
+          "label": "2급"
+        },
+        {
+          "score": 60,
+          "label": "3급"
+        }
+      ],
+      "composition": [
+        {
+          "category": "round-76",
+          "count": 50,
+          "points": 2
+        }
+      ]
+    },
+    {
+      "id": "round-75",
+      "label": "제75회 심화",
+      "timeLimitMin": 80,
+      "passScore": 60,
+      "preserveOrder": true,
+      "useQuestionPoints": true,
+      "gradeThresholds": [
+        {
+          "score": 80,
+          "label": "1급"
+        },
+        {
+          "score": 70,
+          "label": "2급"
+        },
+        {
+          "score": 60,
+          "label": "3급"
+        }
+      ],
+      "composition": [
+        {
+          "category": "round-75",
+          "count": 50,
+          "points": 2
+        }
+      ]
+    },
+    {
+      "id": "round-74",
+      "label": "제74회 심화",
+      "timeLimitMin": 80,
+      "passScore": 60,
+      "preserveOrder": true,
+      "useQuestionPoints": true,
+      "gradeThresholds": [
+        {
+          "score": 80,
+          "label": "1급"
+        },
+        {
+          "score": 70,
+          "label": "2급"
+        },
+        {
+          "score": 60,
+          "label": "3급"
+        }
+      ],
+      "composition": [
+        {
+          "category": "round-74",
+          "count": 50,
+          "points": 2
+        }
+      ]
+    },
+    {
+      "id": "round-73",
+      "label": "제73회 심화",
+      "timeLimitMin": 80,
+      "passScore": 60,
+      "preserveOrder": true,
+      "useQuestionPoints": true,
+      "gradeThresholds": [
+        {
+          "score": 80,
+          "label": "1급"
+        },
+        {
+          "score": 70,
+          "label": "2급"
+        },
+        {
+          "score": 60,
+          "label": "3급"
+        }
+      ],
+      "composition": [
+        {
+          "category": "round-73",
+          "count": 50,
+          "points": 2
+        }
+      ]
+    },
+    {
+      "id": "round-72",
+      "label": "제72회 심화",
+      "timeLimitMin": 80,
+      "passScore": 60,
+      "preserveOrder": true,
+      "useQuestionPoints": true,
+      "gradeThresholds": [
+        {
+          "score": 80,
+          "label": "1급"
+        },
+        {
+          "score": 70,
+          "label": "2급"
+        },
+        {
+          "score": 60,
+          "label": "3급"
+        }
+      ],
+      "composition": [
+        {
+          "category": "round-72",
+          "count": 50,
+          "points": 2
+        }
+      ]
+    },
+    {
+      "id": "round-71",
+      "label": "제71회 심화",
+      "timeLimitMin": 80,
+      "passScore": 60,
+      "preserveOrder": true,
+      "useQuestionPoints": true,
+      "gradeThresholds": [
+        {
+          "score": 80,
+          "label": "1급"
+        },
+        {
+          "score": 70,
+          "label": "2급"
+        },
+        {
+          "score": 60,
+          "label": "3급"
+        }
+      ],
+      "composition": [
+        {
+          "category": "round-71",
+          "count": 50,
+          "points": 2
+        }
+      ]
+    },
+    {
+      "id": "round-70",
+      "label": "제70회 심화",
+      "timeLimitMin": 80,
+      "passScore": 60,
+      "preserveOrder": true,
+      "useQuestionPoints": true,
+      "gradeThresholds": [
+        {
+          "score": 80,
+          "label": "1급"
+        },
+        {
+          "score": 70,
+          "label": "2급"
+        },
+        {
+          "score": 60,
+          "label": "3급"
+        }
+      ],
+      "composition": [
+        {
+          "category": "round-70",
+          "count": 50,
+          "points": 2
+        }
+      ]
+    },
+    {
+      "id": "round-69",
+      "label": "제69회 심화",
+      "timeLimitMin": 80,
+      "passScore": 60,
+      "preserveOrder": true,
+      "useQuestionPoints": true,
+      "gradeThresholds": [
+        {
+          "score": 80,
+          "label": "1급"
+        },
+        {
+          "score": 70,
+          "label": "2급"
+        },
+        {
+          "score": 60,
+          "label": "3급"
+        }
+      ],
+      "composition": [
+        {
+          "category": "round-69",
+          "count": 50,
+          "points": 2
+        }
+      ]
+    },
+    {
+      "id": "round-68",
+      "label": "제68회 심화",
+      "timeLimitMin": 80,
+      "passScore": 60,
+      "preserveOrder": true,
+      "useQuestionPoints": true,
+      "gradeThresholds": [
+        {
+          "score": 80,
+          "label": "1급"
+        },
+        {
+          "score": 70,
+          "label": "2급"
+        },
+        {
+          "score": 60,
+          "label": "3급"
+        }
+      ],
+      "composition": [
+        {
+          "category": "round-68",
+          "count": 50,
+          "points": 2
+        }
+      ]
+    },
+    {
+      "id": "round-67",
+      "label": "제67회 심화",
+      "timeLimitMin": 80,
+      "passScore": 60,
+      "preserveOrder": true,
+      "useQuestionPoints": true,
+      "gradeThresholds": [
+        {
+          "score": 80,
+          "label": "1급"
+        },
+        {
+          "score": 70,
+          "label": "2급"
+        },
+        {
+          "score": 60,
+          "label": "3급"
+        }
+      ],
+      "composition": [
+        {
+          "category": "round-67",
+          "count": 50,
+          "points": 2
+        }
+      ]
+    },
+    {
+      "id": "round-66",
+      "label": "제66회 심화",
+      "timeLimitMin": 80,
+      "passScore": 60,
+      "preserveOrder": true,
+      "useQuestionPoints": true,
+      "gradeThresholds": [
+        {
+          "score": 80,
+          "label": "1급"
+        },
+        {
+          "score": 70,
+          "label": "2급"
+        },
+        {
+          "score": 60,
+          "label": "3급"
+        }
+      ],
+      "composition": [
+        {
+          "category": "round-66",
+          "count": 50,
+          "points": 2
+        }
+      ]
+    },
+    {
+      "id": "round-65",
+      "label": "제65회 심화",
+      "timeLimitMin": 80,
+      "passScore": 60,
+      "preserveOrder": true,
+      "useQuestionPoints": true,
+      "gradeThresholds": [
+        {
+          "score": 80,
+          "label": "1급"
+        },
+        {
+          "score": 70,
+          "label": "2급"
+        },
+        {
+          "score": 60,
+          "label": "3급"
+        }
+      ],
+      "composition": [
+        {
+          "category": "round-65",
+          "count": 50,
+          "points": 2
+        }
+      ]
+    },
+    {
+      "id": "round-64",
+      "label": "제64회 심화",
+      "timeLimitMin": 80,
+      "passScore": 60,
+      "preserveOrder": true,
+      "useQuestionPoints": true,
+      "gradeThresholds": [
+        {
+          "score": 80,
+          "label": "1급"
+        },
+        {
+          "score": 70,
+          "label": "2급"
+        },
+        {
+          "score": 60,
+          "label": "3급"
+        }
+      ],
+      "composition": [
+        {
+          "category": "round-64",
+          "count": 50,
+          "points": 2
+        }
+      ]
+    },
+    {
+      "id": "round-63",
+      "label": "제63회 심화",
+      "timeLimitMin": 80,
+      "passScore": 60,
+      "preserveOrder": true,
+      "useQuestionPoints": true,
+      "gradeThresholds": [
+        {
+          "score": 80,
+          "label": "1급"
+        },
+        {
+          "score": 70,
+          "label": "2급"
+        },
+        {
+          "score": 60,
+          "label": "3급"
+        }
+      ],
+      "composition": [
+        {
+          "category": "round-63",
+          "count": 50,
+          "points": 2
+        }
+      ]
+    },
+    {
+      "id": "round-62",
+      "label": "제62회 심화",
+      "timeLimitMin": 80,
+      "passScore": 60,
+      "preserveOrder": true,
+      "useQuestionPoints": true,
+      "gradeThresholds": [
+        {
+          "score": 80,
+          "label": "1급"
+        },
+        {
+          "score": 70,
+          "label": "2급"
+        },
+        {
+          "score": 60,
+          "label": "3급"
+        }
+      ],
+      "composition": [
+        {
+          "category": "round-62",
+          "count": 50,
+          "points": 2
+        }
+      ]
+    },
+    {
+      "id": "round-61",
+      "label": "제61회 심화",
+      "timeLimitMin": 80,
+      "passScore": 60,
+      "preserveOrder": true,
+      "useQuestionPoints": true,
+      "gradeThresholds": [
+        {
+          "score": 80,
+          "label": "1급"
+        },
+        {
+          "score": 70,
+          "label": "2급"
+        },
+        {
+          "score": 60,
+          "label": "3급"
+        }
+      ],
+      "composition": [
+        {
+          "category": "round-61",
+          "count": 50,
+          "points": 2
+        }
+      ]
+    },
+    {
+      "id": "round-60",
+      "label": "제60회 심화",
+      "timeLimitMin": 80,
+      "passScore": 60,
+      "preserveOrder": true,
+      "useQuestionPoints": true,
+      "gradeThresholds": [
+        {
+          "score": 80,
+          "label": "1급"
+        },
+        {
+          "score": 70,
+          "label": "2급"
+        },
+        {
+          "score": 60,
+          "label": "3급"
+        }
+      ],
+      "composition": [
+        {
+          "category": "round-60",
+          "count": 50,
+          "points": 2
+        }
+      ]
+    },
+    {
+      "id": "round-59",
+      "label": "제59회 심화",
+      "timeLimitMin": 80,
+      "passScore": 60,
+      "preserveOrder": true,
+      "useQuestionPoints": true,
+      "gradeThresholds": [
+        {
+          "score": 80,
+          "label": "1급"
+        },
+        {
+          "score": 70,
+          "label": "2급"
+        },
+        {
+          "score": 60,
+          "label": "3급"
+        }
+      ],
+      "composition": [
+        {
+          "category": "round-59",
+          "count": 50,
+          "points": 2
+        }
+      ]
+    },
+    {
+      "id": "round-58",
+      "label": "제58회 심화",
+      "timeLimitMin": 80,
+      "passScore": 60,
+      "preserveOrder": true,
+      "useQuestionPoints": true,
+      "gradeThresholds": [
+        {
+          "score": 80,
+          "label": "1급"
+        },
+        {
+          "score": 70,
+          "label": "2급"
+        },
+        {
+          "score": 60,
+          "label": "3급"
+        }
+      ],
+      "composition": [
+        {
+          "category": "round-58",
+          "count": 50,
+          "points": 2
+        }
+      ]
+    },
+    {
+      "id": "round-57",
+      "label": "제57회 심화",
+      "timeLimitMin": 80,
+      "passScore": 60,
+      "preserveOrder": true,
+      "useQuestionPoints": true,
+      "gradeThresholds": [
+        {
+          "score": 80,
+          "label": "1급"
+        },
+        {
+          "score": 70,
+          "label": "2급"
+        },
+        {
+          "score": 60,
+          "label": "3급"
+        }
+      ],
+      "composition": [
+        {
+          "category": "round-57",
+          "count": 50,
+          "points": 2
+        }
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "round": 81,
+      "date": "2026-11-28",
+      "title": "제81회 한국사능력검정시험 심화 문제지 및 정답표",
+      "sourceUrl": "https://www.historyexam.go.kr/pst/view.do?bbs=dat&pst_sno=1000030168",
+      "questionUrl": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202611280156040660",
+      "answerUrl": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202611280156041751"
+    },
+    {
+      "round": 80,
+      "date": "2026-10-17",
+      "title": "제80회 한국사능력검정시험 심화 문제지와 정답표",
+      "sourceUrl": "https://www.historyexam.go.kr/pst/view.do?bbs=dat&pst_sno=1000030154",
+      "questionUrl": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202610171048317020",
+      "answerUrl": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202610171048318191"
+    },
+    {
+      "round": 79,
+      "date": "2026-08-09",
+      "title": "제79회 한국사능력검정시험 심화 문제지와 정답표",
+      "sourceUrl": "https://www.historyexam.go.kr/pst/view.do?bbs=dat&pst_sno=1000030131",
+      "questionUrl": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202608090227540820",
+      "answerUrl": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202608090111475331"
+    },
+    {
+      "round": 78,
+      "date": "2026-05-23",
+      "title": "제78회 한국사능력검정시험 심화 문제지와 정답표",
+      "sourceUrl": "https://www.historyexam.go.kr/pst/view.do?bbs=dat&pst_sno=1000030119",
+      "questionUrl": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202605230140467170",
+      "answerUrl": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202605230140467941"
+    },
+    {
+      "round": 77,
+      "date": "2026-02-07",
+      "title": "제77회 한국사능력검정시험 심화 문제지와 정답표",
+      "sourceUrl": "https://www.historyexam.go.kr/pst/view.do?bbs=dat&pst_sno=1000030110",
+      "questionUrl": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202602071228075140",
+      "answerUrl": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202602071050519721"
+    },
+    {
+      "round": 76,
+      "date": "2025-10-18",
+      "title": "제76회 한국사능력검정시험 심화 문제지와 정답표",
+      "sourceUrl": "https://www.historyexam.go.kr/pst/view.do?bbs=dat&pst_sno=1000030098",
+      "questionUrl": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202510180138534030",
+      "answerUrl": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202510180138535251"
+    },
+    {
+      "round": 75,
+      "date": "2025-08-09",
+      "title": "제75회 한국사능력검정시험 심화 문제지와 정답표",
+      "sourceUrl": "https://www.historyexam.go.kr/pst/view.do?bbs=dat&pst_sno=1000030080",
+      "questionUrl": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202508091211578890",
+      "answerUrl": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202508091211596241"
+    },
+    {
+      "round": 74,
+      "date": "2025-05-24",
+      "title": "제74회 한국사능력검정시험 심화 문제지와 정답표",
+      "sourceUrl": "https://www.historyexam.go.kr/pst/view.do?bbs=dat&pst_sno=1000030069",
+      "questionUrl": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202505241213575190",
+      "answerUrl": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202505241213576251"
+    },
+    {
+      "round": 73,
+      "date": "2025-02-16",
+      "title": "제73회 한국사능력검정시험 심화 문제지와 정답표",
+      "sourceUrl": "https://www.historyexam.go.kr/pst/view.do?bbs=dat&pst_sno=1000030052",
+      "questionUrl": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202502161203255660",
+      "answerUrl": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202502161203256681"
+    },
+    {
+      "round": 72,
+      "date": "2024-10-20",
+      "title": "제72회 한국사능력검정시험 심화 문제지와 정답표",
+      "sourceUrl": "https://www.historyexam.go.kr/pst/view.do?bbs=dat&pst_sno=1000030043",
+      "questionUrl": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202410201053136300",
+      "answerUrl": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202410201053138631"
+    },
+    {
+      "round": 71,
+      "date": "2024-08-10",
+      "title": "제71회 한국사능력검정시험 심화 문제지와 정답표",
+      "sourceUrl": "https://www.historyexam.go.kr/pst/view.do?bbs=dat&pst_sno=1000030032",
+      "questionUrl": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202408101138402030",
+      "answerUrl": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202408101138403551"
+    },
+    {
+      "round": 70,
+      "date": "2024-05-25",
+      "title": "제70회 한국사능력검정시험 심화 문제지와 정답표",
+      "sourceUrl": "https://www.historyexam.go.kr/pst/view.do?bbs=dat&pst_sno=1000030012",
+      "questionUrl": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202405251204104430",
+      "answerUrl": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202405251205112771"
+    },
+    {
+      "round": 69,
+      "date": "2024-02-17",
+      "title": "제69회 한국사능력검정시험 심화 문제지와 정답표",
+      "sourceUrl": "https://www.historyexam.go.kr/pst/view.do?bbs=dat&pst_sno=1000029997",
+      "questionUrl": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202402171202232240",
+      "answerUrl": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202402171202233941"
+    },
+    {
+      "round": 68,
+      "date": "2023-12-02",
+      "title": "제68회 한국사능력검정시험 심화 문제지와 정답표",
+      "sourceUrl": "https://www.historyexam.go.kr/pst/view.do?bbs=dat&pst_sno=1000029984",
+      "questionUrl": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202312021231272410",
+      "answerUrl": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202312021231274741"
+    },
+    {
+      "round": 67,
+      "date": "2023-10-21",
+      "title": "제67회 한국사능력검정시험 심화 시험지와 정답표",
+      "sourceUrl": "https://www.historyexam.go.kr/pst/view.do?bbs=dat&pst_sno=1000029978",
+      "questionUrl": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202310211223458130",
+      "answerUrl": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202310211223459441"
+    },
+    {
+      "round": 66,
+      "date": "2023-08-13",
+      "title": "제66회 한국사능력검정시험 심화 문제지와 정답표",
+      "sourceUrl": "https://www.historyexam.go.kr/pst/view.do?bbs=dat&pst_sno=1000029966",
+      "questionUrl": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202308131157406580",
+      "answerUrl": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202308131157407821"
+    },
+    {
+      "round": 65,
+      "date": "2023-06-17",
+      "title": "제65회 한국사능력검정시험 심화 문제지 및 정답표",
+      "sourceUrl": "https://www.historyexam.go.kr/pst/view.do?bbs=dat&pst_sno=1000029957",
+      "questionUrl": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202306170100293950",
+      "answerUrl": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202306170100295101"
+    },
+    {
+      "round": 64,
+      "date": "2023-04-15",
+      "title": "제64회 한국사능력검정시험 심화 문제지와 정답표",
+      "sourceUrl": "https://www.historyexam.go.kr/pst/view.do?bbs=dat&pst_sno=1000029951",
+      "questionUrl": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202304150208567920",
+      "answerUrl": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202304150208571061"
+    },
+    {
+      "round": 63,
+      "date": "2023-02-21",
+      "title": "제63회 한국사능력검정시험 심화 문제지와 정답(정정 게시)",
+      "sourceUrl": "https://www.historyexam.go.kr/pst/view.do?bbs=dat&pst_sno=1000029944",
+      "questionUrl": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202302210241560190",
+      "answerUrl": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202302210241560901"
+    },
+    {
+      "round": 62,
+      "date": "2022-12-03",
+      "title": "제62회 한국사능력검정시험 심화 문제지와 정답표",
+      "sourceUrl": "https://www.historyexam.go.kr/pst/view.do?bbs=dat&pst_sno=1000029925",
+      "questionUrl": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202212030114524850",
+      "answerUrl": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202212030114526171"
+    },
+    {
+      "round": 61,
+      "date": "2022-10-22",
+      "title": "제61회 한국사능력검정시험 심화 문제지와 정답표",
+      "sourceUrl": "https://www.historyexam.go.kr/pst/view.do?bbs=dat&pst_sno=1000029914",
+      "questionUrl": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202210221238091100",
+      "answerUrl": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202210221238092121"
+    },
+    {
+      "round": 60,
+      "date": "2022-08-06",
+      "title": "제60회 한국사능력검정시험 심화 문제지와 정답표",
+      "sourceUrl": "https://www.historyexam.go.kr/pst/view.do?bbs=dat&pst_sno=1000029888",
+      "questionUrl": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202208061208035700",
+      "answerUrl": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202208061209131581"
+    },
+    {
+      "round": 59,
+      "date": "2022-06-11",
+      "title": "제59회 한국사능력검정시험 심화 문제지와 정답지",
+      "sourceUrl": "https://www.historyexam.go.kr/pst/view.do?bbs=dat&pst_sno=1000029870",
+      "questionUrl": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202206111220219660",
+      "answerUrl": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202206111220221491"
+    },
+    {
+      "round": 58,
+      "date": "2022-04-10",
+      "title": "제58회 한국사능력검정시험 심화 문제지와 정답표",
+      "sourceUrl": "https://www.historyexam.go.kr/pst/view.do?bbs=dat&pst_sno=1000029858",
+      "questionUrl": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202204101206251930",
+      "answerUrl": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202606151046528291"
+    },
+    {
+      "round": 57,
+      "date": "2022-02-12",
+      "title": "제57회 한국사능력검정시험 심화 문제지와 정답",
+      "sourceUrl": "https://www.historyexam.go.kr/pst/view.do?bbs=dat&pst_sno=1000029845",
+      "questionUrl": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202202121210460170",
+      "answerUrl": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202606151210497381"
+    }
+  ]
+}

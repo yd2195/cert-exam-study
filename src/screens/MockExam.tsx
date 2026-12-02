@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import { categoryLabel, useApp } from '../store';
 import { go } from '../router';
-import { isCorrect, shuffle } from '../srs';
+import { isCorrect, shuffle, requiredAnswerCount } from '../srs';
 import type { MockExamDef, Question, Stars } from '../types';
 import { Header } from '../components/common';
 import QuestionView from '../components/QuestionView';
@@ -23,9 +23,9 @@ function buildMock(def: MockExamDef, pool: Question[]): { items: Item[]; skipped
       skipped.push(slot.category);
       continue;
     }
-    for (const q of shuffle(cands).slice(0, slot.count)) {
+    for (const q of (def.preserveOrder ? [...cands].sort((a, b) => a.no - b.no) : shuffle(cands)).slice(0, slot.count)) {
       used.add(q.id);
-      items.push({ q, points: slot.points });
+      items.push({ q, points: def.useQuestionPoints ? (q.points ?? slot.points) : slot.points });
     }
   }
   return { items, skipped };
@@ -51,10 +51,11 @@ export default function MockExam({ mockId }: { mockId?: string }) {
             <li>
               문항 구성:{' '}
               {mock.composition
-                .map((s) => `${categoryLabel(def, s.category)}${s.answerCount === 2 ? '(2답)' : ''} ${s.count}문항×${s.points}점`)
+                .map((s) => `${categoryLabel(def, s.category)}${s.answerCount === 2 ? '(2답)' : ''} ${s.count}문항${mock.useQuestionPoints ? ' · 공식 문항별 1~3점' : `×${s.points}점`}`)
                 .join(', ')}
             </li>
             <li>제한시간 {mock.timeLimitMin}분 · {mock.passScore}점 이상 합격</li>
+            {mock.gradeThresholds && <li>{mock.gradeThresholds.map((g) => `${g.score}점 이상 ${g.label}`).join(' · ')}</li>}
             {optional.map((c) => (
               <li key={c.id}>
                 {c.label}:{' '}
@@ -145,7 +146,7 @@ function MockRun({ mock, onRestart }: { mock: MockExamDef; onRestart: () => void
   }, [finished]);
 
   const toggle = (n: number) => {
-    const need = items[idx].q.answer.length;
+    const need = requiredAnswerCount(items[idx].q);
     setAnswers((all) => {
       const s = all[idx];
       const nextSel = s.includes(n) ? s.filter((x) => x !== n) : need === 1 ? [n] : s.length >= need ? [...s.slice(1), n] : [...s, n];
@@ -192,7 +193,7 @@ function MockRun({ mock, onRestart }: { mock: MockExamDef; onRestart: () => void
         <Header title={`모의고사 결과 · ${mock.label}`} back={`e/${def.id}`} />
         <section className={'card center result ' + (passed ? 'pass' : 'fail')}>
           <div className="big">{score}점</div>
-          <div className="verdict-lg">{passed ? '합격' : '불합격'}</div>
+          <div className="verdict-lg">{mock.gradeThresholds ? (mock.gradeThresholds.find((g) => score >= g.score)?.label ?? '인증 기준 미달') : passed ? '합격' : '불합격'}</div>
           <div className="muted small">
             {mock.passScore}점 이상 합격 · {res.filter(Boolean).length}/{items.length}문항 정답
             {possible !== 100 && ` · ${possible}점 만점을 100점으로 환산`}
@@ -245,7 +246,7 @@ function MockRun({ mock, onRestart }: { mock: MockExamDef; onRestart: () => void
   }
 
   const it = items[idx];
-  const answeredN = answers.filter((a, i) => a.length === items[i].q.answer.length).length;
+  const answeredN = answers.filter((a, i) => a.length === requiredAnswerCount(items[i].q)).length;
   const mm = Math.floor(remain / 60000);
   const ss = Math.floor((remain % 60000) / 1000);
 
@@ -286,7 +287,7 @@ function MockRun({ mock, onRestart }: { mock: MockExamDef; onRestart: () => void
           {items.map((x, i) => (
             <button
               key={i}
-              className={'cell' + (answers[i].length === x.q.answer.length ? ' done' : '') + (i === idx ? ' cur' : '')}
+              className={'cell' + (answers[i].length === requiredAnswerCount(x.q) ? ' done' : '') + (i === idx ? ' cur' : '')}
               onClick={() => setIdx(i)}
             >
               {i + 1}

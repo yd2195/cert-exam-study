@@ -1,0 +1,785 @@
+{
+  "checkedAt": "2026-12-02",
+  "entries": [
+    {
+      "round": 81,
+      "level": "advanced",
+      "title": "제81회 한국사능력검정시험 심화 문제지 및 정답표",
+      "date": "2026-11-28",
+      "postId": "1000030168",
+      "sourceUrl": "https://www.historyexam.go.kr/pst/view.do?bbs=dat&pst_sno=1000030168",
+      "questions": {
+        "file": "81-advanced-questions.pdf",
+        "url": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202611280156040660",
+        "bytes": 28979095,
+        "sha256": "22532699561bda4b0a4a9da9f7f99c9d7bb0720ed37bc0d2ec9a7d9954eb1a41"
+      },
+      "answers": {
+        "file": "81-advanced-answers.pdf",
+        "url": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202611280156041751",
+        "bytes": 32763,
+        "sha256": "e85e94e318cc878b79a27a03daf0b0c036b93a677be3d2299cd40d7cc06c1e3c"
+      }
+    },
+    {
+      "round": 80,
+      "level": "advanced",
+      "title": "제80회 한국사능력검정시험 심화 문제지와 정답표",
+      "date": "2026-10-17",
+      "postId": "1000030154",
+      "sourceUrl": "https://www.historyexam.go.kr/pst/view.do?bbs=dat&pst_sno=1000030154",
+      "questions": {
+        "file": "80-advanced-questions.pdf",
+        "url": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202610171048317020",
+        "bytes": 18201115,
+        "sha256": "e4666c9c95db6bd9f3e90eaf480ab7b761afb9b9bd2f15b25ffe989a7f439140"
+      },
+      "answers": {
+        "file": "80-advanced-answers.pdf",
+        "url": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202610171048318191",
+        "bytes": 32088,
+        "sha256": "71eefccb4ad91ffeec53630bcb6df622a540e65c04fa028db9230c9bf4230f4c"
+      }
+    },
+    {
+      "round": 79,
+      "level": "advanced",
+      "title": "제79회 한국사능력검정시험 심화 문제지와 정답표",
+      "date": "2026-08-09",
+      "postId": "1000030131",
+      "sourceUrl": "https://www.historyexam.go.kr/pst/view.do?bbs=dat&pst_sno=1000030131",
+      "questions": {
+        "file": "79-advanced-questions.pdf",
+        "url": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202608090227540820",
+        "bytes": 17306859,
+        "sha256": "fa82e6c8977670c1b55778b061e33ee367c55cd3f8707806f63d70d8353453d7"
+      },
+      "answers": {
+        "file": "79-advanced-answers.pdf",
+        "url": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202608090111475331",
+        "bytes": 70345,
+        "sha256": "ea380c4a1f4f24ebd4c95ad171aa7ace3fc0654284fbe2d7be4d5b1f675ec393"
+      }
+    },
+    {
+      "round": 79,
+      "level": "basic",
+      "title": "제79회 한국사능력검정시험 기본 문제지와 정답표",
+      "date": "2026-08-09",
+      "postId": "1000030130",
+      "sourceUrl": "https://www.historyexam.go.kr/pst/view.do?bbs=dat&pst_sno=1000030130",
+      "questions": {
+        "file": "79-basic-questions.pdf",
+        "url": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202608090109264420",
+        "bytes": 22135641,
+        "sha256": "0513eb9538e7886d2ec32ae396f42cd3054b9de90beb6000149506c667537362"
+      },
+      "answers": {
+        "file": "79-basic-answers.pdf",
+        "url": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202608090109265381",
+        "bytes": 69985,
+        "sha256": "d157baeae04f8ed6a4414f1f038a49032d94cfe4f5070f90a6a1b9d5f94a7c21"
+      }
+    },
+    {
+      "round": 78,
+      "level": "advanced",
+      "title": "제78회 한국사능력검정시험 심화 문제지와 정답표",
+      "date": "2026-05-23",
+      "postId": "1000030119",
+      "sourceUrl": "https://www.historyexam.go.kr/pst/view.do?bbs=dat&pst_sno=1000030119",
+      "questions": {
+        "file": "78-advanced-questions.pdf",
+        "url": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202605230140467170",
+        "bytes": 18420102,
+        "sha256": "7d96d41c1686c5b3ea3c533d76fbb23235c44d8e55f53e81a320e31cf914fba0"
+      },
+      "answers": {
+        "file": "78-advanced-answers.pdf",
+        "url": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202605230140467941",
+        "bytes": 70087,
+        "sha256": "a8e8513c5d73ae81594460354a7b8a83ddaec9894001ff66cecae40f4d280638"
+      }
+    },
+    {
+      "round": 77,
+      "level": "advanced",
+      "title": "제77회 한국사능력검정시험 심화 문제지와 정답표",
+      "date": "2026-02-07",
+      "postId": "1000030110",
+      "sourceUrl": "https://www.historyexam.go.kr/pst/view.do?bbs=dat&pst_sno=1000030110",
+      "questions": {
+        "file": "77-advanced-questions.pdf",
+        "url": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202602071228075140",
+        "bytes": 17662983,
+        "sha256": "c3ff51d9273f7812a2b84d7fac4e8e1cb9aa642e80a4f53ebfc2a8afc5503e88"
+      },
+      "answers": {
+        "file": "77-advanced-answers.pdf",
+        "url": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202602071050519721",
+        "bytes": 31802,
+        "sha256": "71b9b6ef633f0e70b6a9b3c4565ec2f02a1ba2ef5f805f34d77d41427913b304"
+      }
+    },
+    {
+      "round": 77,
+      "level": "basic",
+      "title": "제77회 한국사능력검정시험 기본 문제지와 정답표",
+      "date": "2026-02-07",
+      "postId": "1000030109",
+      "sourceUrl": "https://www.historyexam.go.kr/pst/view.do?bbs=dat&pst_sno=1000030109",
+      "questions": {
+        "file": "77-basic-questions.pdf",
+        "url": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202602071226588770",
+        "bytes": 20694221,
+        "sha256": "6f1c581280de0369fd7a060cc8e9ef40648eaa630d7da3d5f838e88bfa755563"
+      },
+      "answers": {
+        "file": "77-basic-answers.pdf",
+        "url": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202602071226590111",
+        "bytes": 31883,
+        "sha256": "a5c299275098c3559bfb86075bad164ff6e57f3fab4bdbd59f8bddce6f7f9f75"
+      }
+    },
+    {
+      "round": 76,
+      "level": "advanced",
+      "title": "제76회 한국사능력검정시험 심화 문제지와 정답표",
+      "date": "2025-10-18",
+      "postId": "1000030098",
+      "sourceUrl": "https://www.historyexam.go.kr/pst/view.do?bbs=dat&pst_sno=1000030098",
+      "questions": {
+        "file": "76-advanced-questions.pdf",
+        "url": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202510180138534030",
+        "bytes": 19906868,
+        "sha256": "b25c8617eb817711a54e69c09040298bf1b102f59fe29aebaad3558981e834f3"
+      },
+      "answers": {
+        "file": "76-advanced-answers.pdf",
+        "url": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202510180138535251",
+        "bytes": 34825,
+        "sha256": "9da8824061aa649e0c1246edc70bf86cb29273cbe24eabf11b636123d3c9e98b"
+      }
+    },
+    {
+      "round": 75,
+      "level": "basic",
+      "title": "제75회 한국사능력검정시험 기본 문제지와 정답표",
+      "date": "2025-08-09",
+      "postId": "1000030081",
+      "sourceUrl": "https://www.historyexam.go.kr/pst/view.do?bbs=dat&pst_sno=1000030081",
+      "questions": {
+        "file": "75-basic-questions.pdf",
+        "url": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202508091215519960",
+        "bytes": 27304543,
+        "sha256": "4395752dc08c3b08ebcc7696e86a8fabfef9751e5a44114631cab34a4c31d378"
+      },
+      "answers": {
+        "file": "75-basic-answers.pdf",
+        "url": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202508091215521851",
+        "bytes": 32515,
+        "sha256": "e7b8b56d1681fdded500c8ac5c0a054bfb33d0adabf9913a517dbd10012711c6"
+      }
+    },
+    {
+      "round": 75,
+      "level": "advanced",
+      "title": "제75회 한국사능력검정시험 심화 문제지와 정답표",
+      "date": "2025-08-09",
+      "postId": "1000030080",
+      "sourceUrl": "https://www.historyexam.go.kr/pst/view.do?bbs=dat&pst_sno=1000030080",
+      "questions": {
+        "file": "75-advanced-questions.pdf",
+        "url": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202508091211578890",
+        "bytes": 25105226,
+        "sha256": "2af5466f3be54d75eb65098f042f5f9c56de01fd213a71dfbe460ea222cc137e"
+      },
+      "answers": {
+        "file": "75-advanced-answers.pdf",
+        "url": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202508091211596241",
+        "bytes": 26860,
+        "sha256": "9ecff7c82b2f0343d3e6fd9dec389431411257e00fd8a53b11d519cb58c5dad1"
+      }
+    },
+    {
+      "round": 74,
+      "level": "advanced",
+      "title": "제74회 한국사능력검정시험 심화 문제지와 정답표",
+      "date": "2025-05-24",
+      "postId": "1000030069",
+      "sourceUrl": "https://www.historyexam.go.kr/pst/view.do?bbs=dat&pst_sno=1000030069",
+      "questions": {
+        "file": "74-advanced-questions.pdf",
+        "url": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202505241213575190",
+        "bytes": 10271310,
+        "sha256": "7d7322d680119d7b7b89c7465edc1dd8d0f06e8180594aff69b7d34502a44c79"
+      },
+      "answers": {
+        "file": "74-advanced-answers.pdf",
+        "url": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202505241213576251",
+        "bytes": 26798,
+        "sha256": "db21586adfbe6df757b51a87eb0824cb414379cbe8f984c8fe1709e5b3643b46"
+      }
+    },
+    {
+      "round": 73,
+      "level": "advanced",
+      "title": "제73회 한국사능력검정시험 심화 문제지와 정답표",
+      "date": "2025-02-16",
+      "postId": "1000030052",
+      "sourceUrl": "https://www.historyexam.go.kr/pst/view.do?bbs=dat&pst_sno=1000030052",
+      "questions": {
+        "file": "73-advanced-questions.pdf",
+        "url": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202502161203255660",
+        "bytes": 11181005,
+        "sha256": "d6ad706f1bd7ce3a0b18d7b7cdda9439d10b7b712121428b21af2c31268c4836"
+      },
+      "answers": {
+        "file": "73-advanced-answers.pdf",
+        "url": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202502161203256681",
+        "bytes": 28265,
+        "sha256": "0dfeee4af303493e95a3a30c7f7cd890377f067789bdb7c00a9cc90af15c6347"
+      }
+    },
+    {
+      "round": 73,
+      "level": "basic",
+      "title": "제73회 한국사능력검정시험 기본 문제지와 정답표",
+      "date": "2025-02-16",
+      "postId": "1000030051",
+      "sourceUrl": "https://www.historyexam.go.kr/pst/view.do?bbs=dat&pst_sno=1000030051",
+      "questions": {
+        "file": "73-basic-questions.pdf",
+        "url": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202502161146105380",
+        "bytes": 26083634,
+        "sha256": "f7298700bf31c5a423de5de5d4fe433d68ff0a945c8b872097e9b6673f3f4e7d"
+      },
+      "answers": {
+        "file": "73-basic-answers.pdf",
+        "url": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202502161146106921",
+        "bytes": 30528,
+        "sha256": "a70ecf88728e4423f6cb880f27f469caba38a3a61a8ce97082a4610aec40ec4f"
+      }
+    },
+    {
+      "round": 72,
+      "level": "advanced",
+      "title": "제72회 한국사능력검정시험 심화 문제지와 정답표",
+      "date": "2024-10-20",
+      "postId": "1000030043",
+      "sourceUrl": "https://www.historyexam.go.kr/pst/view.do?bbs=dat&pst_sno=1000030043",
+      "questions": {
+        "file": "72-advanced-questions.pdf",
+        "url": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202410201053136300",
+        "bytes": 31386554,
+        "sha256": "87307e726a2605000a087b3c97ec2bae8e4c079ca2a2ef2b567cc9a4a415b9b5"
+      },
+      "answers": {
+        "file": "72-advanced-answers.pdf",
+        "url": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202410201053138631",
+        "bytes": 35910,
+        "sha256": "9f71656a1dfa110393e5097d3712c708e498470b3355ce680543ea959a59bfc7"
+      }
+    },
+    {
+      "round": 71,
+      "level": "advanced",
+      "title": "제71회 한국사능력검정시험 심화 문제지와 정답표",
+      "date": "2024-08-10",
+      "postId": "1000030032",
+      "sourceUrl": "https://www.historyexam.go.kr/pst/view.do?bbs=dat&pst_sno=1000030032",
+      "questions": {
+        "file": "71-advanced-questions.pdf",
+        "url": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202408101138402030",
+        "bytes": 20813899,
+        "sha256": "4faa9016aa092da3684782b3c46f7ba04165c954649334ad5ba9956f4399c4a6"
+      },
+      "answers": {
+        "file": "71-advanced-answers.pdf",
+        "url": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202408101138403551",
+        "bytes": 36183,
+        "sha256": "d412bab448e17d15d0cfd71d6c98a524c109157362b854316d55b280ee6a2a4e"
+      }
+    },
+    {
+      "round": 71,
+      "level": "basic",
+      "title": "제71회 한국사능력검정시험 기본 문제지와 정답표",
+      "date": "2024-08-10",
+      "postId": "1000030031",
+      "sourceUrl": "https://www.historyexam.go.kr/pst/view.do?bbs=dat&pst_sno=1000030031",
+      "questions": {
+        "file": "71-basic-questions.pdf",
+        "url": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202408101136469700",
+        "bytes": 26494715,
+        "sha256": "a00d1114956abbcc936c3ea8d978696bca1cdf8658824fe25b9503b935c8d5dd"
+      },
+      "answers": {
+        "file": "71-basic-answers.pdf",
+        "url": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202408100223286551",
+        "bytes": 32171,
+        "sha256": "709f40a88e7a674ca3d2e911301bcd40cb99510f4887c7e7c2c443878232245a"
+      }
+    },
+    {
+      "round": 70,
+      "level": "advanced",
+      "title": "제70회 한국사능력검정시험 심화 문제지와 정답표",
+      "date": "2024-05-25",
+      "postId": "1000030012",
+      "sourceUrl": "https://www.historyexam.go.kr/pst/view.do?bbs=dat&pst_sno=1000030012",
+      "questions": {
+        "file": "70-advanced-questions.pdf",
+        "url": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202405251204104430",
+        "bytes": 6299435,
+        "sha256": "4e9195f278bfdb5223cef43d60ff3bb1d55f09e4db0af803476392b08acc978c"
+      },
+      "answers": {
+        "file": "70-advanced-answers.pdf",
+        "url": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202405251205112771",
+        "bytes": 36557,
+        "sha256": "06b1ae9f5e8a33b8b9cd5c3f5d3c4d0acd6049e31a4a4b45a38658c574a252c1"
+      }
+    },
+    {
+      "round": 69,
+      "level": "basic",
+      "title": "제69회 한국사능력검정시험 기본 문제지와 정답표",
+      "date": "2024-02-17",
+      "postId": "1000029998",
+      "sourceUrl": "https://www.historyexam.go.kr/pst/view.do?bbs=dat&pst_sno=1000029998",
+      "questions": {
+        "file": "69-basic-questions.pdf",
+        "url": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202402171205245550",
+        "bytes": 21637222,
+        "sha256": "c70c5bff7ea2ef020aa5904b3336a94be4851839a11dab1de83e2a9d19820ec1"
+      },
+      "answers": {
+        "file": "69-basic-answers.pdf",
+        "url": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202402171205249941",
+        "bytes": 35485,
+        "sha256": "f284ca9d93270ff0605c40995ad652eeb72a9306598a8fdd75b27178170569be"
+      }
+    },
+    {
+      "round": 69,
+      "level": "advanced",
+      "title": "제69회 한국사능력검정시험 심화 문제지와 정답표",
+      "date": "2024-02-17",
+      "postId": "1000029997",
+      "sourceUrl": "https://www.historyexam.go.kr/pst/view.do?bbs=dat&pst_sno=1000029997",
+      "questions": {
+        "file": "69-advanced-questions.pdf",
+        "url": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202402171202232240",
+        "bytes": 19151217,
+        "sha256": "9656cfbd40c3ed2b9f13ebb96e9a347bad87db8511dfe8954857baf7ccc91a26"
+      },
+      "answers": {
+        "file": "69-advanced-answers.pdf",
+        "url": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202402171202233941",
+        "bytes": 35681,
+        "sha256": "8596e629436c89d05719cb063470cdef4217df5954e39c7f141311542d5f6183"
+      }
+    },
+    {
+      "round": 68,
+      "level": "advanced",
+      "title": "제68회 한국사능력검정시험 심화 문제지와 정답표",
+      "date": "2023-12-02",
+      "postId": "1000029984",
+      "sourceUrl": "https://www.historyexam.go.kr/pst/view.do?bbs=dat&pst_sno=1000029984",
+      "questions": {
+        "file": "68-advanced-questions.pdf",
+        "url": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202312021231272410",
+        "bytes": 21269874,
+        "sha256": "a407b26f559eeeed787b1e2d2e99f96532c9e7673372efd82aa0bd8362864fa9"
+      },
+      "answers": {
+        "file": "68-advanced-answers.pdf",
+        "url": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202312021231274741",
+        "bytes": 29461,
+        "sha256": "37f0db72ac12ecf607fb8e954a08f9283b5dcb41ce5631edbebe996f02d07d75"
+      }
+    },
+    {
+      "round": 67,
+      "level": "basic",
+      "title": "제67회 한국사능력검정시험 기본 시험지와 정답표",
+      "date": "2023-10-21",
+      "postId": "1000029979",
+      "sourceUrl": "https://www.historyexam.go.kr/pst/view.do?bbs=dat&pst_sno=1000029979",
+      "questions": {
+        "file": "67-basic-questions.pdf",
+        "url": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202310211224416310",
+        "bytes": 7663609,
+        "sha256": "641980cef3a53061cc6eb677d15def23663ed381b594b7d58377dcd116df606b"
+      },
+      "answers": {
+        "file": "67-basic-answers.pdf",
+        "url": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202310211224416911",
+        "bytes": 30843,
+        "sha256": "baedd11e1b5365c8c56a3c77a7a6013afbd8035fa6322e9cac51cd6d0d719ed6"
+      }
+    },
+    {
+      "round": 67,
+      "level": "advanced",
+      "title": "제67회 한국사능력검정시험 심화 시험지와 정답표",
+      "date": "2023-10-21",
+      "postId": "1000029978",
+      "sourceUrl": "https://www.historyexam.go.kr/pst/view.do?bbs=dat&pst_sno=1000029978",
+      "questions": {
+        "file": "67-advanced-questions.pdf",
+        "url": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202310211223458130",
+        "bytes": 10680516,
+        "sha256": "0b07c5ac8a53be69eb839afd48ac044170a3b77a037f4ba48bdb629f02df3e9e"
+      },
+      "answers": {
+        "file": "67-advanced-answers.pdf",
+        "url": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202310211223459441",
+        "bytes": 29996,
+        "sha256": "f2dd107d03de8915f61a0d3dc75873661fb36e01fa77dedd1b87b81efe02d6b8"
+      }
+    },
+    {
+      "round": 66,
+      "level": "advanced",
+      "title": "제66회 한국사능력검정시험 심화 문제지와 정답표",
+      "date": "2023-08-13",
+      "postId": "1000029966",
+      "sourceUrl": "https://www.historyexam.go.kr/pst/view.do?bbs=dat&pst_sno=1000029966",
+      "questions": {
+        "file": "66-advanced-questions.pdf",
+        "url": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202308131157406580",
+        "bytes": 16234486,
+        "sha256": "d00670a2b083d47b66d6e5ff1ad32c1765f493bd9d98230065c2edaefcaa8d18"
+      },
+      "answers": {
+        "file": "66-advanced-answers.pdf",
+        "url": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202308131157407821",
+        "bytes": 36029,
+        "sha256": "591619732675e6f2655bbea597e42e08280c500a74265b98acacaa882da5a839"
+      }
+    },
+    {
+      "round": 66,
+      "level": "basic",
+      "title": "제66회 한국사능력검정시험 기본 문제지와 정답표",
+      "date": "2023-08-13",
+      "postId": "1000029965",
+      "sourceUrl": "https://www.historyexam.go.kr/pst/view.do?bbs=dat&pst_sno=1000029965",
+      "questions": {
+        "file": "66-basic-questions.pdf",
+        "url": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202308131156480550",
+        "bytes": 19069185,
+        "sha256": "f2967d08be978858d992e320b17950f24bf99081ce4ee52c4096a6e0a8534273"
+      },
+      "answers": {
+        "file": "66-basic-answers.pdf",
+        "url": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202308131156482451",
+        "bytes": 35849,
+        "sha256": "7721b72feded01b258976a1cff49ae1906dae4e766b1d245c9c9fc4b191f5d81"
+      }
+    },
+    {
+      "round": 65,
+      "level": "advanced",
+      "title": "제65회 한국사능력검정시험 심화 문제지 및 정답표",
+      "date": "2023-06-17",
+      "postId": "1000029957",
+      "sourceUrl": "https://www.historyexam.go.kr/pst/view.do?bbs=dat&pst_sno=1000029957",
+      "questions": {
+        "file": "65-advanced-questions.pdf",
+        "url": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202306170100293950",
+        "bytes": 10498027,
+        "sha256": "a50a6611da47601837319ba912a756586a2568634e925f4807fd7f46d6e14753"
+      },
+      "answers": {
+        "file": "65-advanced-answers.pdf",
+        "url": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202306170100295101",
+        "bytes": 31299,
+        "sha256": "12d805fdc905a3777e12ba5559bec57bcaf2731ec6ac9b4d754df6e86d9629ce"
+      }
+    },
+    {
+      "round": 64,
+      "level": "advanced",
+      "title": "제64회 한국사능력검정시험 심화 문제지와 정답표",
+      "date": "2023-04-15",
+      "postId": "1000029951",
+      "sourceUrl": "https://www.historyexam.go.kr/pst/view.do?bbs=dat&pst_sno=1000029951",
+      "questions": {
+        "file": "64-advanced-questions.pdf",
+        "url": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202304150208567920",
+        "bytes": 18809270,
+        "sha256": "483dbf4e35c9888d6d36cbd0495db34c506ef06f2b1f64f31c3931b2f07332a0"
+      },
+      "answers": {
+        "file": "64-advanced-answers.pdf",
+        "url": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202304150208571061",
+        "bytes": 36133,
+        "sha256": "ea6742c2dec57e129b87ebba734a73e4527126390a84ed2923ed0a24d67d3280"
+      }
+    },
+    {
+      "round": 64,
+      "level": "basic",
+      "title": "제64회 한국사능력검정시험 기본 문제지와 정답표",
+      "date": "2023-04-15",
+      "postId": "1000029950",
+      "sourceUrl": "https://www.historyexam.go.kr/pst/view.do?bbs=dat&pst_sno=1000029950",
+      "questions": {
+        "file": "64-basic-questions.pdf",
+        "url": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202304150202393920",
+        "bytes": 20186285,
+        "sha256": "8005db89f14801b7950a98b21264c0eaf67fb6824b1a4f1d9d513f19ae9415cc"
+      },
+      "answers": {
+        "file": "64-basic-answers.pdf",
+        "url": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202304150202398471",
+        "bytes": 35817,
+        "sha256": "5f9900b4dd232418fdde9be8d0bb7e96e0c31cc2c29f56966dec2e5bee794153"
+      }
+    },
+    {
+      "round": 63,
+      "level": "advanced",
+      "title": "제63회 한국사능력검정시험 심화 문제지와 정답(정정 게시)",
+      "date": "2023-02-21",
+      "postId": "1000029944",
+      "sourceUrl": "https://www.historyexam.go.kr/pst/view.do?bbs=dat&pst_sno=1000029944",
+      "questions": {
+        "file": "63-advanced-questions.pdf",
+        "url": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202302210241560190",
+        "bytes": 4397404,
+        "sha256": "42f3f331ce2fb5fb4ff267b18ab255bb4370f5f187f6464ca63f681c9ce38b14"
+      },
+      "answers": {
+        "file": "63-advanced-answers.pdf",
+        "url": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202302210241560901",
+        "bytes": 45310,
+        "sha256": "8fd315a7e3b1b371ccebaa491a98bea369bd3005c813c069352ba369609f3274"
+      }
+    },
+    {
+      "round": 63,
+      "level": "basic",
+      "title": "제63회 한국사능력검정시험 기본 문제지와 정답",
+      "date": "2023-02-11",
+      "postId": "1000029933",
+      "sourceUrl": "https://www.historyexam.go.kr/pst/view.do?bbs=dat&pst_sno=1000029933",
+      "questions": {
+        "file": "63-basic-questions.pdf",
+        "url": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202302111231079940",
+        "bytes": 6885453,
+        "sha256": "849b59a33440cdfd0a1648098fef15164fc0f8d570681e83274ab4fecbe69ad8"
+      },
+      "answers": {
+        "file": "63-basic-answers.pdf",
+        "url": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202302111231080991",
+        "bytes": 29867,
+        "sha256": "27441a5d1aab88dec2d59331aebd13e579600c6298601158bd9244d37d21f16d"
+      }
+    },
+    {
+      "round": 62,
+      "level": "advanced",
+      "title": "제62회 한국사능력검정시험 심화 문제지와 정답표",
+      "date": "2022-12-03",
+      "postId": "1000029925",
+      "sourceUrl": "https://www.historyexam.go.kr/pst/view.do?bbs=dat&pst_sno=1000029925",
+      "questions": {
+        "file": "62-advanced-questions.pdf",
+        "url": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202212030114524850",
+        "bytes": 8179181,
+        "sha256": "ecae832581e2ebcacc51df30800c1495175e14f4c67902363dd49c74c207e963"
+      },
+      "answers": {
+        "file": "62-advanced-answers.pdf",
+        "url": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202212030114526171",
+        "bytes": 30076,
+        "sha256": "0a22ea4bf355384e4d1c734ab1018ca24861c585db4b04cca94e2391adca70b8"
+      }
+    },
+    {
+      "round": 61,
+      "level": "basic",
+      "title": "제61회 한국사능력검정시험 기본 문제지와 정답표",
+      "date": "2022-10-22",
+      "postId": "1000029915",
+      "sourceUrl": "https://www.historyexam.go.kr/pst/view.do?bbs=dat&pst_sno=1000029915",
+      "questions": {
+        "file": "61-basic-questions.pdf",
+        "url": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202210221239043790",
+        "bytes": 8442322,
+        "sha256": "a842aefec6ec1df41b7364d326db8b8842f1af80d38152792a9fd63d5f726201"
+      },
+      "answers": {
+        "file": "61-basic-answers.pdf",
+        "url": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202210221239044541",
+        "bytes": 30736,
+        "sha256": "1add4a61b7c173dc3c7e2e0bca040a58e24666cd61d7fdb4be78da6190791b47"
+      }
+    },
+    {
+      "round": 61,
+      "level": "advanced",
+      "title": "제61회 한국사능력검정시험 심화 문제지와 정답표",
+      "date": "2022-10-22",
+      "postId": "1000029914",
+      "sourceUrl": "https://www.historyexam.go.kr/pst/view.do?bbs=dat&pst_sno=1000029914",
+      "questions": {
+        "file": "61-advanced-questions.pdf",
+        "url": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202210221238091100",
+        "bytes": 3505972,
+        "sha256": "80b4a83a1bd11208302d3f447cbb3025f6225d98953e98a57196dd29c4604f09"
+      },
+      "answers": {
+        "file": "61-advanced-answers.pdf",
+        "url": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202210221238092121",
+        "bytes": 30866,
+        "sha256": "f8235a345606d3a775d924ca504449541ce34bd287c663c455a5371ec6341491"
+      }
+    },
+    {
+      "round": 60,
+      "level": "basic",
+      "title": "제60회 한국사능력검정시험 기본 문제지와 정답표",
+      "date": "2022-08-06",
+      "postId": "1000029889",
+      "sourceUrl": "https://www.historyexam.go.kr/pst/view.do?bbs=dat&pst_sno=1000029889",
+      "questions": {
+        "file": "60-basic-questions.pdf",
+        "url": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202208061222547150",
+        "bytes": 16041442,
+        "sha256": "e2464dd8946947d45613820511cbc7787c3522467296043af5c158fe8470f9e8"
+      },
+      "answers": {
+        "file": "60-basic-answers.pdf",
+        "url": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202208290439219521",
+        "bytes": 35902,
+        "sha256": "d61d372bdb485bf3e495d707a5dca2219becc6787252c24d08f5cfa4f81279e7"
+      }
+    },
+    {
+      "round": 60,
+      "level": "advanced",
+      "title": "제60회 한국사능력검정시험 심화 문제지와 정답표",
+      "date": "2022-08-06",
+      "postId": "1000029888",
+      "sourceUrl": "https://www.historyexam.go.kr/pst/view.do?bbs=dat&pst_sno=1000029888",
+      "questions": {
+        "file": "60-advanced-questions.pdf",
+        "url": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202208061208035700",
+        "bytes": 9894692,
+        "sha256": "a9307f7307d88b7179e55c1750a79788328110d81c2e5b21e7209376ddeeb71d"
+      },
+      "answers": {
+        "file": "60-advanced-answers.pdf",
+        "url": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202208061209131581",
+        "bytes": 30141,
+        "sha256": "4a00db57bd3f78f1d46bd5ec07fa812d27d586c4dcb7e7b3e66a6785c936534a"
+      }
+    },
+    {
+      "round": 59,
+      "level": "advanced",
+      "title": "제59회 한국사능력검정시험 심화 문제지와 정답지",
+      "date": "2022-06-11",
+      "postId": "1000029870",
+      "sourceUrl": "https://www.historyexam.go.kr/pst/view.do?bbs=dat&pst_sno=1000029870",
+      "questions": {
+        "file": "59-advanced-questions.pdf",
+        "url": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202206111220219660",
+        "bytes": 9188748,
+        "sha256": "5bc8d63f62d10da22219828770a02d5c8a075da4a0efff0885a4556015ef411f"
+      },
+      "answers": {
+        "file": "59-advanced-answers.pdf",
+        "url": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202206111220221491",
+        "bytes": 35367,
+        "sha256": "54861cfb6beb0d046941016efdc87fa1b04b63c7c9d07b003e4de338e392f07f"
+      }
+    },
+    {
+      "round": 58,
+      "level": "basic",
+      "title": "제58회 한국사능력검정시험 기본 문제지와 정답표",
+      "date": "2022-04-10",
+      "postId": "1000029859",
+      "sourceUrl": "https://www.historyexam.go.kr/pst/view.do?bbs=dat&pst_sno=1000029859",
+      "questions": {
+        "file": "58-basic-questions.pdf",
+        "url": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202204101207418470",
+        "bytes": 6586322,
+        "sha256": "390283679466349bb0c0decb75c9e33fc982bfb6d6a9388de0e10b8edae0edfb"
+      },
+      "answers": {
+        "file": "58-basic-answers.pdf",
+        "url": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202606151047166611",
+        "bytes": 27597,
+        "sha256": "6a1d7bcae4180a0beee304491b132ead8f525a1e898c8971d7f542615052fe2d"
+      }
+    },
+    {
+      "round": 58,
+      "level": "advanced",
+      "title": "제58회 한국사능력검정시험 심화 문제지와 정답표",
+      "date": "2022-04-10",
+      "postId": "1000029858",
+      "sourceUrl": "https://www.historyexam.go.kr/pst/view.do?bbs=dat&pst_sno=1000029858",
+      "questions": {
+        "file": "58-advanced-questions.pdf",
+        "url": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202204101206251930",
+        "bytes": 7191475,
+        "sha256": "1ae7ce85165c1d9412b12f57d4339b71d0ac1e514861d9efb6ff9350a3a2209d"
+      },
+      "answers": {
+        "file": "58-advanced-answers.pdf",
+        "url": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202606151046528291",
+        "bytes": 25993,
+        "sha256": "ea2f7bc1ed520e2127037ce7edfb82ec30812e671179a1ec6f332eff47bd4454"
+      }
+    },
+    {
+      "round": 57,
+      "level": "basic",
+      "title": "제57회 한국사능력검정시험 기본 문제지와 정답",
+      "date": "2022-02-12",
+      "postId": "1000029846",
+      "sourceUrl": "https://www.historyexam.go.kr/pst/view.do?bbs=dat&pst_sno=1000029846",
+      "questions": {
+        "file": "57-basic-questions.pdf",
+        "url": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202202121211580680",
+        "bytes": 7908675,
+        "sha256": "8a5ff2c4acb87488a7748f4632a271bdf1947998a365312d9986c291d41fca2a"
+      },
+      "answers": {
+        "file": "57-basic-answers.pdf",
+        "url": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202606151211273981",
+        "bytes": 36092,
+        "sha256": "ef56801c2f33b3475753f2e2295b592ce8821c84a7989a0a2c46b539b63cca0d"
+      }
+    },
+    {
+      "round": 57,
+      "level": "advanced",
+      "title": "제57회 한국사능력검정시험 심화 문제지와 정답",
+      "date": "2022-02-12",
+      "postId": "1000029845",
+      "sourceUrl": "https://www.historyexam.go.kr/pst/view.do?bbs=dat&pst_sno=1000029845",
+      "questions": {
+        "file": "57-advanced-questions.pdf",
+        "url": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202202121210460170",
+        "bytes": 11457615,
+        "sha256": "3a69a598abb12338aa6b006e7d314f8e802d8b4711628d74726315125a273234"
+      },
+      "answers": {
+        "file": "57-advanced-answers.pdf",
+        "url": "https://www.historyexam.go.kr/atchFile/FileDown.do?atch_file_id=B_202606151210497381",
+        "bytes": 27494,
+        "sha256": "c3b6ec8ed0c8cf403debeb3a6675871d7fef1293b189ca394e04224c69fc8b70"
+      }
+    }
+  ]
+}

@@ -28,6 +28,18 @@ export interface MockExamDef {
   timeLimitMin: number;
   passScore: number;
   composition: MockSlot[];
+  preserveOrder?: boolean;
+  useQuestionPoints?: boolean;
+  gradeThresholds?: { score: number; label: string }[];
+}
+
+export interface ExamResource {
+  round: number;
+  date: string;
+  title: string;
+  sourceUrl: string;
+  questionUrl: string;
+  answerUrl: string;
 }
 
 export interface ExamDef {
@@ -38,6 +50,7 @@ export interface ExamDef {
   version: string;
   categories: Category[];
   mockExams: MockExamDef[];
+  resources?: ExamResource[];
 }
 
 export interface Question {
@@ -53,6 +66,11 @@ export interface Question {
   explanation: string;
   explanationImages?: string[];
   tags?: string[];
+  originalNo?: number;
+  allCorrect?: boolean;
+  points?: number;
+  searchText?: string;
+  sourceUrl?: string;
 }
 
 export interface Attempt {
