@@ -5,7 +5,7 @@ import { BUCKETS, bucketQuestions, shuffle } from '../srs';
 import { Header, ProgressBar, SourceNote } from '../components/common';
 
 export default function ExamHome() {
-  const { exam, state, setSession } = useApp();
+  const { exam, state, setSession, setCursor } = useApp();
   const def = exam!.def;
   const qs = exam!.questions;
   const [cat, setCat] = useState<string>('all');
@@ -19,14 +19,20 @@ export default function ExamHome() {
   const solved = qs.filter((q) => state.progress[q.id]?.attempts.length).length;
   const cats = def.categories.filter((c) => qs.some((q) => q.category === c.id));
   const pool = cat === 'all' ? qs : qs.filter((q) => q.category === cat);
-  const cursorKey = 'seq:' + cat;
-  const cursor = Math.min(state.cursor[cursorKey] ?? 0, pool.length);
+  // 이어풀기: 마지막으로 푼 문항 번호 다음부터 (영상형을 켜고 꺼도 위치가 어긋나지 않음)
+  const cursorKey = 'seqNo:' + cat;
+  const lastNo = state.cursor[cursorKey] ?? 0;
+  const resumeIdx = Math.max(0, pool.findIndex((q) => q.no > lastNo));
+  const resuming = lastNo > 0 && pool.some((q) => q.no > lastNo);
 
-  const start = (title: string, ids: string[], extra?: { cursorKey: string; cursorBase: number }) => {
+  const start = (title: string, ids: string[], extra?: { cursorKey: string }) => {
     if (!ids.length) return alert('풀 문제가 없습니다.');
     setSession({ title, ids, ...extra });
     go(`e/${def.id}/quiz`);
   };
+
+  const mockCount = (m: (typeof def.mockExams)[number]) =>
+    m.composition.filter((s) => qs.some((q) => q.category === s.category)).reduce((n, s) => n + s.count, 0);
 
   const catLabel = cat === 'all' ? '전체' : cats.find((c) => c.id === cat)?.label;
 
@@ -70,32 +76,27 @@ export default function ExamHome() {
           <button
             className="btn"
             onClick={() =>
-              start(`순서대로 · ${catLabel}`, pool.slice(cursor >= pool.length ? 0 : cursor).map((q) => q.id), {
-                cursorKey,
-                cursorBase: cursor >= pool.length ? 0 : cursor,
-              })
-            }
+{
+              if (!resuming) setCursor(cursorKey, 0); // 끝까지 풀었으면 처음부터
+              start(`순서대로 · ${catLabel}`, pool.slice(resuming ? resumeIdx : 0).map((q) => q.id), { cursorKey });
+            }}
           >
             순서대로
-            <small>{cursor > 0 && cursor < pool.length ? `${pool[cursor].no}번부터 이어풀기` : `${pool.length}문항`}</small>
+            <small>{resuming ? `${pool[resumeIdx].no}번부터 이어풀기` : `${pool.length}문항`}</small>
           </button>
-          <button className="btn" onClick={() => start(`랜덤 ${count}문항 · ${catLabel}`, shuffle(pool).slice(0, count).map((q) => q.id))}>
-            랜덤
-            <small>
-              <select
-                value={count}
-                onClick={(e) => e.stopPropagation()}
-                onChange={(e) => setCount(Number(e.target.value))}
-                aria-label="문항 수"
-              >
-                {[10, 20, 40, 100].map((n) => (
-                  <option key={n} value={n}>
-                    {n}문항
-                  </option>
-                ))}
-              </select>
-            </small>
-          </button>
+          <div className="btn-split">
+            <button className="btn" onClick={() => start(`랜덤 ${count}문항 · ${catLabel}`, shuffle(pool).slice(0, count).map((q) => q.id))}>
+              랜덤
+              <small>{Math.min(count, pool.length)}문항</small>
+            </button>
+            <select value={count} onChange={(e) => setCount(Number(e.target.value))} aria-label="랜덤 문항 수">
+              {[10, 20, 40, 100].map((n) => (
+                <option key={n} value={n}>
+                  {n}개
+                </option>
+              ))}
+            </select>
+          </div>
         </div>
       </section>
 
@@ -106,7 +107,7 @@ export default function ExamHome() {
             <a key={m.id} className="btn" href={`#/e/${def.id}/mock/${m.id}`}>
               {m.label}
               <small>
-                40문항 · {m.timeLimitMin}분 · {m.passScore}점 합격
+                {mockCount(m)}문항 · {m.timeLimitMin}분 · {m.passScore}점 합격
               </small>
             </a>
           ))}

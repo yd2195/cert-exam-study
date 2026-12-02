@@ -254,6 +254,7 @@ function MockRun({ mock, onRestart }: { mock: MockExamDef; onRestart: () => void
       <Header
         title={`모의고사 · ${mock.label}`}
         back={`e/${def.id}`}
+        confirmLeave="모의고사를 그만둘까요? 지금까지 고른 답은 저장되지 않습니다."
         right={<span className={'timer' + (remain < 5 * 60000 ? ' warn' : '')}>{mm}:{String(ss).padStart(2, '0')}</span>}
       />
       <div className="quiz-progress">

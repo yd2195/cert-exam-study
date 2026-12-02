@@ -3,6 +3,7 @@
 검정시험 문제은행을 풀고, **틀린 문제**와 **스스로 별 2개 이하로 평가한 문제**를 골라 다시 푸는 학습 웹앱입니다.
 1차로 **운전면허 학과시험**(도로교통공단 공개 문제은행 1,136문항, 2026.11.30. 기준)을 넣었고, 한국사능력검정시험 등을 같은 구조로 추가할 예정입니다.
 
+- 바로 쓰기: **https://cert-exam-theta.vercel.app**
 - 기획 문서: [docs/PRD.md](docs/PRD.md)
 
 ## 주요 기능
@@ -16,7 +17,8 @@
 | 모의고사 | 제1종(70점)/제2종(60점) 보통, 40문항 40분, 유형별 배점, 합격 판정 |
 | 영상형 | **설정에서 포함 여부 선택** (기본 제외). PDF에 영상이 없어 문제·해설과 공단 홈페이지 안내만 표시 |
 | 학습 현황 | 유형별 진도·정답률, 별점 분포, 최근 7일 풀이 수, 모의고사 기록 |
-| 기타 | 문제 찾기(번호·낱말), 오프라인(PWA), 다크 모드, 글자 크기, 기록 내보내기/가져오기 |
+| 오프라인 | 홈 화면에 추가(PWA). 설정 → "오프라인용 데이터 받기"로 문제·그림 전체(약 6MB)를 미리 받아 두면 인터넷 없이 사용 |
+| 기타 | 문제 찾기(번호·낱말), 다크 모드, 글자 크기, 기록 내보내기/가져오기 |
 
 학습 기록은 브라우저(localStorage)에만 저장되며 서버로 전송되지 않습니다.
 
@@ -46,6 +48,8 @@ python3 scripts/convert_driver_license.py 문제은행.pdf --version 2026-11-30
 python3 scripts/validate_questions.py public/exams/driver-license/questions.json --expected 1136
 ```
 
+2026.11.30판은 정답 1,136건·보기 수를 PDF 텍스트에서 별도 방식으로 다시 뽑아 대조해 모두 일치함을 확인했습니다. (원문 389번은 정답이 "1. 3"으로 오타 표기되어 있으나 "2가지" 문항이므로 1, 3으로 처리)
+
 - 검증 항목: 문항 수, 번호 연속, 보기 수(4/5), 정답 범위, "2가지" 문구와 정답 개수, 해설·이미지 누락
 - 사진형/일러스트형 구분은 `--illust-from 781`(일러스트형 시작 번호)로 지정합니다. 새 판에서 구간이 바뀌면 이미지를 보고 값을 바꿔 주세요.
 - 문항 ID(`dl-0001`)는 번호 기준이라, 번호가 바뀌면 기존 학습 기록과 어긋날 수 있습니다.
@@ -60,8 +64,8 @@ python3 scripts/validate_questions.py public/exams/driver-license/questions.json
 
 정적 사이트라 어디에나 올릴 수 있습니다 (해시 라우팅 + 상대 경로).
 
-- **Vercel**: 저장소를 가져오면 `vercel.json` 설정으로 바로 빌드됩니다.
-- **GitHub Pages**: Settings → Pages → Source를 "GitHub Actions"로 바꾸면 `main`에 푸시할 때 배포됩니다. (비공개 저장소는 유료 플랜 필요)
+- **Vercel (사용 중)**: 프로젝트 `cert-exam` — `main`에 푸시하면 자동 배포됩니다. 주소: https://cert-exam-theta.vercel.app
+- **GitHub Pages (선택)**: Settings → Pages → Source를 "GitHub Actions"로 바꾼 뒤 Actions 탭에서 수동 실행합니다. 자동 배포를 원하면 `.github/workflows/deploy-pages.yml`의 `push` 트리거 주석을 푸세요.
 
 ## 출처
 

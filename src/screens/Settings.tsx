@@ -1,7 +1,8 @@
-import { useRef } from 'react';
+import { useRef, useState } from 'react';
 import { useApp } from '../store';
 import { exportAll, importAll, loadExamState, resetExam } from '../storage';
-import { Header } from '../components/common';
+import { Header, ProgressBar } from '../components/common';
+import { downloadForOffline } from '../offline';
 import type { Settings } from '../types';
 
 export default function SettingsScreen() {
@@ -11,6 +12,18 @@ export default function SettingsScreen() {
   const back = exam ? `e/${exam.def.id}` : '';
   const optional = exam?.def.categories.filter((c) => c.optional) ?? [{ id: 'video', label: '영상형' }];
   const readyIds = exams.filter((e) => e.status === 'ready').map((e) => e.id);
+  const [dl, setDl] = useState<{ done: number; total: number; msg?: string }>();
+
+  const doDownload = async () => {
+    if (!exam) return;
+    setDl({ done: 0, total: 1 });
+    try {
+      const r = await downloadForOffline(exam.def.id, exam.allQuestions, (done, total) => setDl({ done, total }));
+      setDl({ done: 1, total: 1, msg: r.failed ? `${r.ok}개 받음, ${r.failed}개 실패 — 다시 눌러 주세요.` : `완료: ${r.ok}개 파일을 받았습니다. 이제 인터넷 없이도 풀 수 있어요.` });
+    } catch (e) {
+      setDl({ done: 0, total: 1, msg: e instanceof Error ? e.message : String(e) });
+    }
+  };
 
   const doExport = () => {
     const data = exportAll(readyIds);
@@ -115,6 +128,20 @@ export default function SettingsScreen() {
           </select>
         </label>
       </section>
+
+      {exam && (
+        <section className="card">
+          <h3>오프라인 사용</h3>
+          <p className="muted small">
+            {exam.def.title}의 문제와 그림(약 6MB)을 미리 받아 두면 인터넷이 없어도 모든 문제를 풀 수 있습니다. 와이파이에서 받는 것을 권합니다.
+          </p>
+          {dl && !dl.msg && <ProgressBar value={dl.done} max={dl.total} />}
+          {dl?.msg && <p className="small">{dl.msg}</p>}
+          <button className="btn block" disabled={!!dl && !dl.msg} onClick={doDownload}>
+            {dl && !dl.msg ? `받는 중… ${dl.done}/${dl.total}` : '오프라인용 데이터 받기'}
+          </button>
+        </section>
+      )}
 
       <section className="card">
         <h3>기록 관리</h3>

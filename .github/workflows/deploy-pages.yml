@@ -1,9 +1,10 @@
-# GitHub Pages 배포 (저장소 Settings > Pages > Source 를 "GitHub Actions" 로 설정)
-# 비공개 저장소에서 Pages를 쓰려면 유료 플랜이 필요합니다. 비공개로 둘 거면 Vercel 배포를 쓰세요.
+# GitHub Pages 배포 (선택). 기본 배포는 Vercel이 main 푸시마다 자동으로 합니다.
+# Pages도 쓰려면: Settings > Pages > Source 를 "GitHub Actions" 로 바꾸고,
+# 아래 push 트리거 주석을 풀거나 Actions 탭에서 수동 실행(Run workflow)하세요.
 name: Deploy to GitHub Pages
 on:
-  push:
-    branches: [main]
+  # push:
+  #   branches: [main]
   workflow_dispatch:
 permissions:
   contents: read

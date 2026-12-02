@@ -2,11 +2,29 @@ import { useEffect, useState, type ReactNode } from 'react';
 import type { Stars } from '../types';
 import { STAR_LABELS } from '../srs';
 
-export function Header({ title, back, right }: { title: string; back?: string; right?: ReactNode }) {
+export function Header({
+  title,
+  back,
+  right,
+  confirmLeave,
+}: {
+  title: string;
+  back?: string;
+  right?: ReactNode;
+  /** 뒤로 갈 때 확인 문구 (예: 진행 중인 모의고사) */
+  confirmLeave?: string;
+}) {
   return (
     <header className="top">
       {back !== undefined ? (
-        <a className="icon-btn" href={'#/' + back} aria-label="뒤로">
+        <a
+          className="icon-btn"
+          href={'#/' + back}
+          aria-label="뒤로"
+          onClick={(e) => {
+            if (confirmLeave && !confirm(confirmLeave)) e.preventDefault();
+          }}
+        >
           ‹
         </a>
       ) : (

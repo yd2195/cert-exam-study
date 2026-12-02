@@ -86,7 +86,7 @@ export interface MockRecord {
 export interface ExamState {
   progress: Record<string, Progress>;
   mocks: MockRecord[];
-  /** 순서대로 풀기 이어풀기 위치 (유형별) */
+  /** 순서대로 풀기: 유형별로 마지막에 푼 문항 번호 (키: seqNo:<유형>) */
   cursor: Record<string, number>;
 }
 

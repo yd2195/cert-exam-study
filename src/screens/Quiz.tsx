@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { useApp } from '../store';
 import { defaultStars, isCorrect, maxStars } from '../srs';
 import type { Stars } from '../types';
@@ -31,6 +31,9 @@ export default function Quiz() {
   const [rated, setRated] = useState<Stars>();
   const [results, setResults] = useState<Result[]>([]);
   const [requeued, setRequeued] = useState<Record<string, number>>({});
+  // 같은 순간에 두 번 평가·두 번 넘김을 막는 가드 (키보드 Enter + 클릭이 겹칠 때)
+  const ratedAt = useRef(-1);
+  const nextTimer = useRef<number>();
 
   useEffect(() => {
     setQueue(initial);
@@ -40,6 +43,7 @@ export default function Quiz() {
     setRated(undefined);
     setResults([]);
     setRequeued({});
+    ratedAt.current = -1;
   }, [initial]);
 
   const q = exam!.byId.get(queue[idx]);
@@ -67,6 +71,7 @@ export default function Quiz() {
   }, [q, selected]);
 
   const next = useCallback(() => {
+    window.clearTimeout(nextTimer.current);
     setIdx((i) => i + 1);
     setSelected([]);
     setRevealed(false);
@@ -75,12 +80,13 @@ export default function Quiz() {
 
   const rate = useCallback(
     (s: Stars) => {
-      if (!q || !revealed || rated) return;
+      if (!q || !revealed || rated || ratedAt.current === idx) return;
+      ratedAt.current = idx;
       const stars = Math.min(s, cap) as Stars;
       answer(q, selected, correct, stars);
       setRated(stars);
       setResults((r) => [...r, { qid: q.id, correct, stars }]);
-      if (session?.cursorKey && idx < initial.length) setCursor(session.cursorKey, (session.cursorBase ?? 0) + idx + 1);
+      if (session?.cursorKey) setCursor(session.cursorKey, Math.max(state.cursor[session.cursorKey] ?? 0, q.no));
       // ★1: 같은 세션 안에서 몇 문제 뒤에 다시
       if (stars === 1 && (requeued[q.id] ?? 0) < MAX_REQUEUE) {
         setRequeued((m) => ({ ...m, [q.id]: (m[q.id] ?? 0) + 1 }));
@@ -89,15 +95,17 @@ export default function Quiz() {
           return [...qq.slice(0, pos), q.id, ...qq.slice(pos)];
         });
       }
-      if (settings.autoNext) setTimeout(next, 250);
+      if (settings.autoNext) nextTimer.current = window.setTimeout(next, 250);
     },
-    [q, revealed, rated, cap, answer, selected, correct, session, idx, initial.length, setCursor, requeued, settings.autoNext, next],
+    [q, revealed, rated, cap, answer, selected, correct, session, idx, state.cursor, setCursor, requeued, settings.autoNext, next],
   );
 
   // 키보드: 1~5 보기 선택 / Enter 제출 / 제출 후 1~5 별점, Enter 다음
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       if (e.target instanceof HTMLInputElement || e.target instanceof HTMLSelectElement) return;
+      // 버튼에 포커스가 있을 때 Enter/Space는 그 버튼의 클릭으로만 처리
+      if (e.target instanceof HTMLButtonElement && (e.key === 'Enter' || e.key === ' ')) return;
       const n = Number(e.key);
       if (!revealed) {
         if (n >= 1 && n <= (q?.choices.length ?? 0)) toggle(n);
@@ -110,6 +118,8 @@ export default function Quiz() {
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
   }, [revealed, rated, q, toggle, submit, rate, next, correct, settings]);
+
+  useEffect(() => () => window.clearTimeout(nextTimer.current), []);
 
   if (!session || !initial.length) {
     return (

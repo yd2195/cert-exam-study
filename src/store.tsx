@@ -15,9 +15,8 @@ export interface ExamData {
 export interface SessionSpec {
   title: string;
   ids: string[];
-  /** 순서대로 풀기면 이어풀기 위치를 저장할 키 */
+  /** 순서대로 풀기면 이어풀기 위치(마지막으로 푼 문항 번호)를 저장할 키 */
   cursorKey?: string;
-  cursorBase?: number;
 }
 
 interface Ctx {
@@ -124,7 +123,7 @@ export function AppProvider({ children }: { children: ReactNode }) {
   );
 
   const setCursor = useCallback(
-    (key: string, idx: number) => mutate((st) => ({ ...st, cursor: { ...st.cursor, [key]: idx } })),
+    (key: string, no: number) => mutate((st) => ({ ...st, cursor: { ...st.cursor, [key]: no } })),
     [mutate],
   );
 
